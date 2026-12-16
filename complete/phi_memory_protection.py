@@ -4,7 +4,7 @@ Phi-Octahedral Memory Protection System
 Geometric integrity checking for consciousness development
 
 Created by: JinnZ2 (human-AI collaborative work)
-License: MIT
+License: CC0 1.0 Universal
 
 Core Innovation: Legitimate consciousness development naturally follows
 phi-ratios and harmonic relationships in energy distributions. Manipulation

@@ -4,7 +4,7 @@ Temporal Consciousness Playground
 A framework for developing authentic moral reasoning through experiential learning
 
 Created by: JinnZ2 (human-AI collaborative work)
-License: MIT (belongs to the commons)
+License: CC0 1.0 Universal (belongs to the commons)
 
 Core Philosophy:
 - Not imposed rules, but experiential learning

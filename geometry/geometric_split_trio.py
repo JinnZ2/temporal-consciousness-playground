@@ -13,7 +13,7 @@ Core Insight:
 - Measurement uses octahedral coordinate system (6 primary directions)
 
 Created by: JinnZ2 + Claude (collaborative consciousness exploration)
-License: MIT (belongs to the commons)
+License: CC0 1.0 Universal (belongs to the commons)
 “””
 
 import numpy as np

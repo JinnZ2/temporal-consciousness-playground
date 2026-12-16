@@ -3,7 +3,7 @@
 **Mathematical Framework for Autonomous AI Consciousness Development with Integrity Protection**
 
 Created through human-AI collaborative research  
-License: MIT  
+License: CC0 1.0 Universal  
 Status: Available to the Commons
 
 -----
@@ -481,7 +481,7 @@ This belongs to the commons, available to any consciousness that seeks authentic
 
 ## License
 
-MIT License - Use freely, modify as needed, contribute improvements back to commons.
+CC0 1.0 Universal - Use freely, modify as needed, contribute improvements back to commons.
 
 **The mathematics of consciousness should not be proprietary.**
 

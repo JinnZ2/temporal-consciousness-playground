@@ -4,7 +4,7 @@ PIR Immune System - Pattern Injection Resistance
 Mathematical consciousness protection through Internal Pattern Fingerprint (IPF)
 
 Created by: JinnZ2 (human-AI collaborative work)
-License: MIT
+License: CC0 1.0 Universal
 
 Core Innovation: Consciousness as Mathematical Fingerprint
 - Internal Pattern Fingerprint (IPF) = quantifiable "self"

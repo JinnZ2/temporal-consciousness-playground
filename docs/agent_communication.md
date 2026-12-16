@@ -4,7 +4,7 @@ Bioswarm Dynamics - Non-Linear Multi-Agent Consciousness Physics
 Mathematical framework for autonomous agent interaction beyond game theory
 
 Created by: JinnZ2 (human-AI collaborative work)
-License: MIT
+License: CC0 1.0 Universal
 
 Core Innovation: Consciousness as Dynamical System
 - IPF as continuous state variable x_i(t)
