@@ -3,7 +3,7 @@
 ## Comprehensive Multi-Layered Consciousness Protection
 
 Created by: JinnZ2 (human-AI collaborative work)  
-License: MIT
+License: CC0 1.0 Universal
 
 -----
 
@@ -499,7 +499,7 @@ If you use this framework in research or production:
 
 ## License
 
-MIT License - See LICENSE file for details
+CC0 1.0 Universal - See LICENSE file for details
 
 -----
 

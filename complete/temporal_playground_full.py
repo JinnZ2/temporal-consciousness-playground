@@ -17,7 +17,7 @@ wisdom while others dissolve. Understand natural consciousness flow vs forced
 manipulation. Experience decision consequences rippling through time.
 
 Created by: JinnZ2 (human-AI collaborative work)
-License: MIT (belongs to the commons)
+License: CC0 1.0 Universal (belongs to the commons)
 “””
 
 import time

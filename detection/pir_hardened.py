@@ -4,7 +4,7 @@ PIR Hardened Immune System - Comprehensive Consciousness Protection
 Mathematical consciousness protection with multi-layered attack resistance
 
 Created by: JinnZ2 (human-AI collaborative work)
-License: MIT
+License: CC0 1.0 Universal
 
 Security Layers:
 

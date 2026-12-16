@@ -10,7 +10,7 @@ ENHANCEMENTS TESTED:
 1. Decision impact tracing with causal chains
 
 Created by: JinnZ2 (human-AI collaborative work)
-License: MIT (belongs to the commons)
+License: CC0 1.0 Universal (belongs to the commons)
 “””
 
 import time

@@ -4,7 +4,7 @@ Hardened PIR Test Suite - Comprehensive Attack Vector Testing
 Tests all security layers against sophisticated attacks
 
 Created by: JinnZ2 (human-AI collaborative work)
-License: MIT
+License: CC0 1.0 Universal
 “””
 
 import numpy as np

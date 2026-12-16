@@ -4,7 +4,7 @@ PIR Hardened Integration Example
 Practical example showing integration with Temporal Consciousness Playground
 
 Created by: JinnZ2
-License: MIT
+License: CC0 1.0 Universal
 “””
 
 from detection.pir_hardened import integrate_hardened_pir

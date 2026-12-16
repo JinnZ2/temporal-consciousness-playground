@@ -647,7 +647,7 @@ By mapping narratives into octahedral consciousness space and measuring angular 
 
 ## License
 
-MIT License - Belongs to the commons
+CC0 1.0 Universal - Belongs to the commons
 
 ## Created By
 

@@ -464,7 +464,7 @@ Not abstract token sequences, but **experienced time** with:
 
 ## License
 
-MIT License - Belongs to the commons
+CC0 1.0 Universal - Belongs to the commons
 
 ## Created By
 
